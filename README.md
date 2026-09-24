@@ -1,6 +1,6 @@
 # Sistema de Ficheros Ext-2
 
-## 📋 Descripción del Proyecto
+## 📋 Descripción del Proyecto 
 
 Este repositorio contiene la implementación completa de un **simulador de sistema de ficheros** basado en la estructura **ext-2 de Linux**. El proyecto constituye una implementación educativa y funcional que replica las características principales del sistema de ficheros ext-2, permitiendo operaciones de lectura, escritura, gestión de directorios y manejo de permisos en una imagen de disco virtual.
 
